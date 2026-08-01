@@ -11,7 +11,7 @@
          <?php
          $sql = "SELECT EmailId,ContactNo from tblcontactusinfo";
 $query = $dbh -> prepare($sql);
-$query->bindParam(':vhid',$vhid, PDO::PARAM_STR);
+//$query->bindParam(':vhid',$vhid, PDO::PARAM_STR);
 $query->execute();
 $results=$query->fetchAll(PDO::FETCH_OBJ);
 foreach ($results as $result) {
