@@ -19,3 +19,12 @@ Open Your browser put inside browser “http://localhost/carrental/admin”
 Login Details for admin :
 Username: admin
 Password: Test@12345
+
+
+
+NOTE: update few things before hosting in LAMP server.
+edit the file "/var/www/html/includes/config.php" and add your database password. eg: define('DB_PASS','Root@123');
+
+Also load the content from "./SQL FILE/carrental.sql" to your database
+eg: mysql -u root -p carrental < "/home/sangeetha/php-project/SQL File/carrental.sql"
+before executing this command, make sure you databse has 'carrental' db created in it.
